@@ -1,0 +1,9 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-05-12T07:05	c7e63fc	blog-to-md	-	70.7	baseline	-	初始评估	dry_run
+2026-05-12T07:10	f292858	blog-to-md	70.7	72.8	keep	检查点设计	添加用户确认检查点	dry_run
+2026-05-12T07:15	b6356f0	blog-to-md	72.8	74.8	keep	边界条件覆盖	添加fallback策略	dry_run
+2026-05-12T07:20	42edf38	blog-to-md	74.8	75.8	keep	Frontmatter质量	丰富触发词	dry_run
+2026-05-12T07:25	5e077b6	blog-to-md	75.8	81.8	keep	指令具体性	添加参数说明和快速开始	dry_run
+2026-05-12T07:30	45a04d8	blog-to-md	81.8	87.8	keep	工作流清晰度	重组为Step 1-2-3流程	dry_run
+2026-05-12T07:35	ab4ed4f	blog-to-md	87.8	93.8	keep	整体架构	添加TL;DR和决策树	dry_run
+2026-05-12T07:40	f9e959c	blog-to-md	93.8	95.8	keep	资源整合度	明确文件结构和导入路径	dry_run

@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "prompt": "我想下载 https://techblog.example.com/ 这个技术博客的文章，保存成Markdown格式，方便离线阅读",
+    "expected": "创建一个Python脚本，使用blog_to_md_core库，配置正确的CSS选择器来抓取博客文章"
+  },
+  {
+    "id": 2,
+    "prompt": "帮我写一个脚本，把 https://devblog.example.com/posts/ 上的技术文章都下载下来，包括代码块要保留语言标记",
+    "expected": "创建脚本，正确配置文章链接选择器和内容选择器，确保代码块能正确识别语言"
+  },
+  {
+    "id": 3,
+    "prompt": "我需要批量下载一个WordPress博客的文章，博客地址是 https://myblog.example.com/，文章列表在首页，有分页",
+    "expected": "创建脚本，配置分页选择器，支持自动翻页抓取所有文章"
+  }
+]
